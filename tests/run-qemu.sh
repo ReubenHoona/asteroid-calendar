@@ -104,11 +104,19 @@ elif [ -n "${SYSROOTS:-}" ] && [ -x "$SYSROOTS/x86_64/qttools-native/usr/bin/lup
 		LP=$LP${LP:+:}$H/$l/usr/lib
 	done
 	CAT=$B/$APP.en.qm
+	# the numerus messages' English forms from the project's en_GB.ts, as the build fills them (qml-asteroid's
+	# Asteroid6EnPlurals.cmake, from the sysroot; without it lrelease writes "%n day(s)" for every count)
+	PL=""
+	for m in "$SYSROOTS"/*/qml-asteroid/usr/share/asteroidapp/cmake/Asteroid6EnPlurals.cmake; do
+		[ -f "$m" ] && PL=$m
+	done
 	(cd "$C" && LD_LIBRARY_PATH=$LP LC_ALL=C.UTF-8 "$H/qttools-native/usr/bin/lupdate" -silent -locations none \
 		-source-language en -target-language en $(find src -name "*.qml" -o -name "*.js") -ts "$B/$APP.en.ts" \
+		&& { [ -z "$PL" ] || [ ! -f "$C/i18n/$APP.en_GB.ts" ] \
+			|| cmake -DTS="$B/$APP.en.ts" -DGB="$C/i18n/$APP.en_GB.ts" -P "$PL"; } \
 		&& LD_LIBRARY_PATH=$LP LC_ALL=C.UTF-8 "$H/qttools-native/usr/bin/lrelease" -silent -idbased \
 		"$B/$APP.en.ts" -qm "$CAT") > "$B/logs/catalog.log" 2>&1 || die "catalog failed: $B/logs/catalog.log"
-	echo "catalog: $APP.en.qm made from this checkout"
+	echo "catalog: $APP.en.qm made from this checkout${PL:+ (plural forms from en_GB.ts)}"
 else
 	CAT=$R/usr/share/translations/$APP.en.qm
 	[ -f "$CAT" ] || die "no $CAT: give SYSROOTS= (to make it) or QM="
