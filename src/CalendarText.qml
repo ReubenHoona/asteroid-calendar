@@ -85,12 +85,11 @@ QtObject {
     //% "Everyone else declined"
     readonly property string everyoneDeclined: qsTrId("id-everyone-declined")
 
-    // the guests segment (plurals guests_segment_number_of_guests*, strings content_description_rsvp_guest_*)
+    // the guests segment (plurals guests_segment_number_of_guests*, strings content_description_rsvp_guest_*); the
+    // language's plural forms (R20-B p-l10n WO-6: stock's getQuantityString, not one/other by n === 1)
     function guests(n) {
-        //% "1 guest"
-        if (n === 1) return qsTrId("id-guests-one")
-        //% "%1 guests"
-        return Logic.format(qsTrId("id-guests-other"), [n])
+        //% "%n guest(s)"
+        return qsTrId("id-guests-n", n)
     }
     readonly property var guestsFormat: ({
         guests: guests,
@@ -146,30 +145,23 @@ QtObject {
         return TimeFormat.date(d, "yMMMd")
     }
 
-    // the unit words of a reminder (plurals.xml Nweeks, Ndays, Nhours, Nminutes)
+    // the unit words of a reminder (plurals.xml Nweeks, Ndays, Nhours, Nminutes), in the language's plural forms
+    // (R20-B p-l10n WO-6)
     function weeks(n) {
-        //% "1 week"
-        if (n === 1) return qsTrId("id-week-one")
-        //% "%1 weeks"
-        return Logic.format(qsTrId("id-weeks-other"), [n])
+        //% "%n week(s)"
+        return qsTrId("id-weeks-n", n)
     }
     function days(n) {
-        //% "1 day"
-        if (n === 1) return qsTrId("id-day-one")
-        //% "%1 days"
-        return Logic.format(qsTrId("id-days-other"), [n])
+        //% "%n day(s)"
+        return qsTrId("id-days-n", n)
     }
     function hours(n) {
-        //% "1 hour"
-        if (n === 1) return qsTrId("id-hour-one")
-        //% "%1 hours"
-        return Logic.format(qsTrId("id-hours-other"), [n])
+        //% "%n hour(s)"
+        return qsTrId("id-hours-n", n)
     }
     function minutes(n) {
-        //% "1 minute"
-        if (n === 1) return qsTrId("id-minute-one")
-        //% "%1 minutes"
-        return Logic.format(qsTrId("id-minutes-other"), [n])
+        //% "%n minute(s)"
+        return qsTrId("id-minutes-n", n)
     }
 
     // what CalendarLogic.timeLine() and title() take

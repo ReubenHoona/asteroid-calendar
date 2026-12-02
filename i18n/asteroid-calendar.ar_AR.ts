@@ -206,5 +206,60 @@
         <source>%1 before at %2</source>
         <translation>قبل %1 في %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n مدعو</numerusform>
+            <numerusform>مدعو واحد (%n)</numerusform>
+            <numerusform>مدعوان (%n)</numerusform>
+            <numerusform>%n مدعوين</numerusform>
+            <numerusform>%n مدعوًا</numerusform>
+            <numerusform>%n مدعو</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>%n من الأسابيع</numerusform>
+            <numerusform>أسبوع واحد</numerusform>
+            <numerusform>أسبوعان (%n)</numerusform>
+            <numerusform>%n أسابيع</numerusform>
+            <numerusform>%n أسبوعًا</numerusform>
+            <numerusform>%n من الأسابيع</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n من الأيام</numerusform>
+            <numerusform>يوم واحد</numerusform>
+            <numerusform>يومان (%n)</numerusform>
+            <numerusform>%n أيام</numerusform>
+            <numerusform>%n يومًا</numerusform>
+            <numerusform>%n من الأيام</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n ساعة</numerusform>
+            <numerusform>%n ساعة</numerusform>
+            <numerusform>%n ساعة</numerusform>
+            <numerusform>%n ساعات</numerusform>
+            <numerusform>%n ساعة</numerusform>
+            <numerusform>%n ساعة</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>%n من الدقائق</numerusform>
+            <numerusform>دقيقة واحدة</numerusform>
+            <numerusform>دقيقتان (%n)</numerusform>
+            <numerusform>%n دقائق</numerusform>
+            <numerusform>%n دقيقة</numerusform>
+            <numerusform>%n من الدقائق</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

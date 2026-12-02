@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1 ముందు %2కి</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n గెస్ట్</numerusform>
+            <numerusform>%n మంది గెస్ట్‌లు</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 వారం</numerusform>
+            <numerusform>%n వారాలు</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n రోజు</numerusform>
+            <numerusform>%n రోజులు</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n గంట</numerusform>
+            <numerusform>%n గంటలు</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 నిమిషం</numerusform>
+            <numerusform>%n నిమిషాలు</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

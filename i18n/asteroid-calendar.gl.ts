@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1 antes das %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n persoa convidada</numerusform>
+            <numerusform>%n persoas convidadas</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 semana</numerusform>
+            <numerusform>%n semanas</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n día</numerusform>
+            <numerusform>%n días</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n hora</numerusform>
+            <numerusform>%n horas</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 minuto</numerusform>
+            <numerusform>%n minutos</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

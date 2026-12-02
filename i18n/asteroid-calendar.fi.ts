@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1 aiemmin klo %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n osallistuja</numerusform>
+            <numerusform>%n osallistujaa</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 viikko</numerusform>
+            <numerusform>%n viikkoa</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n päivä</numerusform>
+            <numerusform>%n päivää</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n tunti</numerusform>
+            <numerusform>%n tuntia</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 minuutti</numerusform>
+            <numerusform>%n minuuttia</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

@@ -171,5 +171,40 @@
         <source>%1 before at %2</source>
         <translation>%1 përpara në %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n i ftuar</numerusform>
+            <numerusform>%n të ftuar</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 javë</numerusform>
+            <numerusform>%n javë</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n ditë</numerusform>
+            <numerusform>%n ditë</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n orë</numerusform>
+            <numerusform>%n orë</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 minutë</numerusform>
+            <numerusform>%n minuta</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

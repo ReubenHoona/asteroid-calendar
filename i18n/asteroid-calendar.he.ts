@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1 לפני בשעה %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n משתתפים</numerusform>
+            <numerusform>%n משתתפים</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>%n שבועות</numerusform>
+            <numerusform>%n שבועות</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n ימים</numerusform>
+            <numerusform>%n ימים</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n שעות</numerusform>
+            <numerusform>%n שעות</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>%n דקות</numerusform>
+            <numerusform>%n דקות</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%2 वाजता %1 पूर्वी</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n अतिथी</numerusform>
+            <numerusform>%n अतिथी</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 आठवडा</numerusform>
+            <numerusform>%n आठवडे</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n दि</numerusform>
+            <numerusform>%n दि</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n ता</numerusform>
+            <numerusform>%n ता</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 मिनिट</numerusform>
+            <numerusform>%n मिनिटे</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

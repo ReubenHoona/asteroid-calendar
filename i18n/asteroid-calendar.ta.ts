@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%2 மணிக்கு %1 நாட்களுக்கு முன்பு</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n விருந்தினர்</numerusform>
+            <numerusform>%n விருந்தினர்கள்</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 வாரம்</numerusform>
+            <numerusform>%n வாரங்கள்</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n நாள்</numerusform>
+            <numerusform>%n நாட்கள்</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n மணிநேரம்</numerusform>
+            <numerusform>%n மணிநேரம்</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 நிமிடம்</numerusform>
+            <numerusform>%n நிமிடங்கள்</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

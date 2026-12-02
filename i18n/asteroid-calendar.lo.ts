@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1 ກ່ອນໜ້າ %2</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>ຜູ້ເຂົ້າຮ່ວມ %n ຄົນ</numerusform>
+            <numerusform>ຜູ້ເຂົ້າຮ່ວມ %n ຄົນ</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>%n ອາທິດ</numerusform>
+            <numerusform>%n ອາທິດ</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n ມື້</numerusform>
+            <numerusform>%n ມື້</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n ຊົ່ວໂມງ</numerusform>
+            <numerusform>%n ຊົ່ວໂມງ</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>%n ນາທີ</numerusform>
+            <numerusform>%n ນາທີ</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>

@@ -206,5 +206,40 @@
         <source>%1 before at %2</source>
         <translation>%1-ის წინ, %2-ზე</translation>
     </message>
+    <message id="id-guests-n" numerus="yes">
+        <source>%n guest(s)</source>
+        <translation>
+            <numerusform>%n სტუმარი</numerusform>
+            <numerusform>%n სტუმარი</numerusform>
+        </translation>
+    </message>
+    <message id="id-weeks-n" numerus="yes">
+        <source>%n week(s)</source>
+        <translation>
+            <numerusform>1 კვირა</numerusform>
+            <numerusform>%n კვირა</numerusform>
+        </translation>
+    </message>
+    <message id="id-days-n" numerus="yes">
+        <source>%n day(s)</source>
+        <translation>
+            <numerusform>%n დღე</numerusform>
+            <numerusform>%n დღე</numerusform>
+        </translation>
+    </message>
+    <message id="id-hours-n" numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n საათი</numerusform>
+            <numerusform>%n საათი</numerusform>
+        </translation>
+    </message>
+    <message id="id-minutes-n" numerus="yes">
+        <source>%n minute(s)</source>
+        <translation>
+            <numerusform>1 წუთი</numerusform>
+            <numerusform>%n წუთი</numerusform>
+        </translation>
+    </message>
 </context>
 </TS>
